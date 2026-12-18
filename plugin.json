@@ -1,0 +1,17 @@
+{
+  "name": "tst-production-log-correlation",
+  "displayName": "Tracing Production Failures Across Distributed Logs and Request IDs (Truy vết lỗi Production qua Log phân tán và Request ID)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-production-log-correlation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tracing Production Failures Across Distributed Logs and Request IDs | Truy vết lỗi Production qua Log phân tán và Request ID - Tái dựng luồng lỗi đầu-cuối qua microservice",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-production-log-correlation (Truy vết lỗi Production qua Log phân tán và Request ID) to my current task",
+    "Validate inputs and checklist for tst-production-log-correlation"
+  ]
+}
